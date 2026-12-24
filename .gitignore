@@ -1,0 +1,8 @@
+.env
+data/*.db*
+node_modules/
+SUBMISSION.md
+JUDGES-TALK.md
+.netlify/
+mehfooz-online.zip
+LATER-LIST.md

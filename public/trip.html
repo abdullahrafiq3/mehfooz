@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mehfooz: journey</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1d5cf0">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="watch">
+<header>
+  <a class="brand" href="/"><img src="icon.svg" alt="" width="34" height="34"><span data-t="brand">Mehfooz</span></a>
+  <button id="lang" class="lang" type="button"></button>
+</header>
+<main>
+  <div class="mapbox"><div id="map" dir="ltr"></div></div>
+  <div class="panel">
+    <h1 id="title" role="status"></h1>
+    <p id="seen"></p>
+    <p id="facts" class="note"></p>
+    <p class="note" id="foot"></p>
+  </div>
+</main>
+<script src="vendor/leaflet.js"></script>
+<script src="words.js"></script>
+<script src="trip.js"></script>
+</body>
+</html>

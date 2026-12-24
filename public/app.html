@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mehfooz: one-tap help in Karachi</title>
+<meta name="description" content="Send an SOS with your location, call the nearest hospital or police, and mark unsafe spots in Karachi.">
+<meta name="theme-color" content="#12235a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-tab="sos">
+<header>
+  <a class="brand" href="/" target="_top"><img src="icon.svg" alt="" width="34" height="34"><span data-t="brand">Mehfooz</span></a>
+  <button id="lang" class="lang" type="button"></button>
+</header>
+<div id="offline" class="offline" role="status" hidden data-t="offlineBar"></div>
+<div id="danger" class="danger" role="alert" hidden></div>
+<main>
+  <div class="panel">
+    <section id="tab-sos" class="tab">
+      <h1 data-t="sosTitle"></h1>
+      <button id="sos" class="sos" type="button"><b>SOS</b><span data-t="sosHint"></span></button>
+      <button id="loc" class="loc" type="button" aria-live="polite"><i></i><span></span></button>
+      <div class="quick"><a class="btn solid" href="tel:15" data-t="quickPolice"></a><a class="btn solid" href="tel:1122" data-t="quickRescue"></a></div>
+      <button id="siren" class="btn line siren" type="button"></button>
+      <div id="safe" class="safe" hidden></div>
+      <div id="trip" class="trip"></div>
+      <div class="say">
+        <label for="detail" data-t="whatHappened"></label>
+        <textarea id="detail" rows="2" maxlength="500"></textarea>
+        <button id="rec" class="btn line" type="button" hidden><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span></span></button>
+        <p id="recNote" class="note" role="status"></p>
+      </div>
+      <h2 data-t="people"></h2>
+      <ul id="contacts" class="list"></ul>
+      <form id="addContact" class="add" autocomplete="off">
+        <input id="cName" maxlength="40" required>
+        <input id="cPhone" type="tel" inputmode="tel" maxlength="20" required dir="ltr">
+        <button class="btn solid" data-t="add"></button>
+      </form>
+      <p id="cError" class="error" role="alert"></p>
+      <label class="me"><span data-t="yourName"></span><input id="myName" maxlength="40"></label>
+      <p class="note" data-t="privacy"></p>
+      <button id="install" class="btn line wide" type="button" data-t="install" hidden></button>
+    </section>
+
+    <section id="tab-near" class="tab" hidden>
+      <h1 data-t="nearTitle"></h1>
+      <div class="lines" id="lines"></div>
+      <a id="traffic" class="btn line wide" target="_blank" rel="noopener" data-t="traffic"></a>
+      <div class="seg" id="kind"><button type="button" data-kind="hospital" data-t="hospitals"></button><button type="button" data-kind="police" data-t="police"></button></div>
+      <p id="nearNote" class="note"></p>
+      <ul id="places" class="list"></ul>
+    </section>
+
+    <section id="tab-spots" class="tab" hidden>
+      <h1 data-t="spotsTitle"></h1>
+      <p class="note" data-t="spotsHelp"></p>
+      <form id="addSpot">
+        <div class="types" id="types"></div>
+        <input id="spotNote" maxlength="140">
+        <button class="btn solid wide" data-t="markHere"></button>
+        <p id="spotMsg" class="note" role="status"></p>
+      </form>
+      <h2 id="spotCount"></h2>
+      <ul id="spots" class="list"></ul>
+    </section>
+  </div>
+  <div class="mapbox"><div id="map" dir="ltr"></div><div id="pin" class="pin" aria-hidden="true"></div>
+    <button id="recentre" class="recentre" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button></div>
+</main>
+<nav>
+  <button type="button" data-go="sos"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M12 8v5M12 16v.1"/></svg><span data-t="navSos"></span></button>
+  <button type="button" data-go="near"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg><span data-t="navNear"></span></button>
+  <button type="button" data-go="spots"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><path d="M12 7v4M12 13.500v.1"/></svg><span data-t="navSpots"></span></button>
+</nav>
+
+<dialog id="sheet">
+  <div class="sheetTop"><h2 data-t="sheetTitle"></h2><button id="close" class="btn line" type="button" data-t="close"></button></div>
+  <p id="sheetLoc" class="note" role="status"></p>
+  <div class="lines" id="sheetLines"></div>
+  <h3 data-t="orSend"></h3>
+  <pre id="preview" dir="auto"></pre>
+  <div id="send"></div>
+  <button class="btn line wide siren" type="button"></button>
+</dialog>
+<script src="vendor/leaflet.js"></script>
+<script src="words.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

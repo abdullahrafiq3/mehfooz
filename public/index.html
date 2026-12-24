@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mehfooz: one tap, and help knows where you are</title>
+<meta name="description" content="Mehfooz is a one-tap safety app for Karachi. Send an SOS with your location, call the nearest hospital or police, and mark unsafe spots.">
+<meta name="theme-color" content="#1d5cf0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top"><img src="icon.svg" alt="" width="36" height="36"><span data-t="brand"></span></a>
+  <button id="lang" type="button"></button>
+  <a class="key coral small" href="app.html" data-t="openSos"></a>
+</header>
+<main id="top">
+  <section id="stage">
+    <div id="pinned">
+      <div id="word" aria-hidden="true"><span></span></div>
+      <canvas id="city" aria-hidden="true"></canvas>
+      <div class="scene" data-scene="0"><h1 data-t="s0h"></h1><p data-t="s0p"></p><a class="key coral" href="app.html" data-t="open"></a></div>
+      <div class="scene" data-scene="1"><h2 data-t="s1h"></h2><p data-t="s1p"></p></div>
+      <div class="scene" data-scene="2"><h2 data-t="s2h"></h2><p data-t="s2p"></p></div>
+      <div class="scene" data-scene="3"><h2 data-t="s3h"></h2><div class="talk"><q data-t="s3q"></q><div data-t="s3a"></div></div><small id="voiceNote" data-t="s3soon"></small></div>
+      <div class="scene" data-scene="4"><h2 data-t="s4h"></h2><p data-t="s4p"></p></div>
+      <button id="next" type="button"><span data-t="scroll"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
+    </div>
+  </section>
+  <section id="try">
+    <div class="tryText"><h2 data-t="tryH"></h2><p data-t="tryP"></p><a class="key navy" href="app.html" data-t="open"></a></div>
+    <div class="phone" id="phone"><div class="screen"></div></div>
+  </section>
+  <section id="end">
+    <h2 data-t="endH"></h2>
+    <div class="calls" id="calls"></div>
+    <p class="credit" data-t="credit"></p>
+  </section>
+</main>
+<script src="landing-words.js"></script>
+<script src="landing.js"></script>
+</body>
+</html>

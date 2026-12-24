@@ -1,0 +1,26 @@
+const TEXT = {
+  en: {
+    brand: 'Mehfooz', other: 'اردو', openSos: 'Open SOS', open: 'Open Mehfooz', scroll: 'Scroll',
+    words: ['MEHFOOZ', 'SOS', 'NEAREST', 'SPEAK', 'CAREFUL'],
+    s0h: 'One tap, and help knows where you are.', s0p: 'A safety app for Karachi. No login, in Urdu and English.',
+    s1h: 'Press once.', s1p: 'WhatsApp opens with your message, your exact location and the nearest landmark already written. You press Send. No internet? It works by SMS.',
+    s2h: 'The closest help, sorted for you.', s2p: '517 hospitals and police stations across Karachi. One button calls, one shows the way.',
+    s3h: 'Too scared to type? Speak.', s3q: 'Meri bike ka accident ho gaya, Nipa pul ke neeche hain…', s3a: 'I had a bike accident. We are under the Nipa bridge.', s3soon: 'Coming next: Gemini will write the clear message for you.', s3n: 'An example. Gemini writes the clear message for you.',
+    s4h: 'See the danger before you reach it.', s4p: 'Mark open gutters, broken lights and loose wires. Mehfooz warns the next person within 100 metres.',
+    tryH: 'This is the real app. Try it.', tryP: 'Press SOS, find a hospital, or mark a spot, right here on the phone.',
+    endH: 'In an emergency, call now.', lines: { 15: 'Police', 1122: 'Rescue', 115: 'Edhi ambulance', 1020: 'Chhipa ambulance' },
+    credit: 'Made for CodeStorm, Hack Day Karachi. Places © OpenStreetMap contributors.',
+  },
+  ur: {
+    brand: 'محفوظ', other: 'English', openSos: 'SOS کھولیں', open: 'محفوظ کھولیں', scroll: 'نیچے دیکھیں',
+    words: ['محفوظ', 'SOS', 'قریب', 'بولیں', 'خبردار'],
+    s0h: 'ایک بار دبائیں، مدد کو آپ کی جگہ معلوم', s0p: 'کراچی کے لیے حفاظتی ایپ۔ لاگ اِن کے بغیر، اردو اور انگریزی میں۔',
+    s1h: 'بس ایک بار دبائیں', s1p: 'واٹس ایپ کھلتا ہے، پیغام، آپ کی جگہ اور قریبی نشانی پہلے سے لکھی ہوتی ہے۔ آپ بھیج دیں۔ انٹرنیٹ نہ ہو تو SMS سے۔',
+    s2h: 'سب سے قریب مدد، ترتیب سے', s2p: 'کراچی کے 517 ہسپتال اور تھانے۔ ایک بٹن سے کال، دوسرے سے راستہ۔',
+    s3h: 'گھبراہٹ میں لکھ نہیں سکتے؟ بولیں', s3q: 'میری بائیک کا ایکسیڈنٹ ہو گیا، نیپا پل کے نیچے ہیں…', s3a: 'میرا بائیک کا حادثہ ہوا ہے۔ ہم نیپا پل کے نیچے ہیں۔', s3soon: 'جلد آ رہا ہے: صاف پیغام Gemini لکھے گا۔', s3n: 'یہ ایک مثال ہے۔ صاف پیغام Gemini لکھتا ہے۔',
+    s4h: 'خطرہ پہنچنے سے پہلے دیکھیں', s4p: 'کھلے گٹر، خراب لائٹ اور لٹکتے تار درج کریں۔ محفوظ 100 میٹر کے اندر اگلے شخص کو خبردار کرتا ہے۔',
+    tryH: 'یہ اصل ایپ ہے، چلا کر دیکھیں', tryP: 'اسی فون پر SOS دبائیں، ہسپتال ڈھونڈیں یا خطرے کی جگہ درج کریں۔',
+    endH: 'ایمرجنسی میں ابھی کال کریں', lines: { 15: 'پولیس', 1122: 'ریسکیو', 115: 'ایدھی ایمبولینس', 1020: 'چھیپا ایمبولینس' },
+    credit: 'CodeStorm، Hack Day Karachi کے لیے بنایا گیا۔ جگہیں © OpenStreetMap contributors۔',
+  },
+};

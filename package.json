@@ -1,0 +1,17 @@
+{
+  "name": "mehfooz",
+  "version": "1.0.0",
+  "description": "One-tap safety app for Karachi",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "build": "node --check netlify/functions/api.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.0.0"
+  }
+}
